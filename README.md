@@ -1,36 +1,18 @@
-# Laxar Valencia · Portfolio starter
+# Laxar Valencia — Portfolio update v2
 
-A one-page, responsive frosted-glass website draft with no paid tools, build process, JavaScript, third-party fonts or external dependencies. The contents are a starting point, not a published site.
+The original glass design, original portrait, three-language selector (English, Español, Français), detailed services, a fictional bilingual medical translation demonstration, a downloadable CV and email contact.
 
-## Preview on your computer
+## Preview
+Open index.html in Chrome, Edge or Firefox. Use the selector in the top navigation to change language without reloading. Your preference is remembered on browsers that allow local storage.
 
-1. Extract the ZIP to a folder.
-2. Double-click `index.html` and open it in Chrome, Edge or Firefox.
-3. Resize your browser window to see the mobile design. Open the file in a text editor (VS Code is convenient) if you want to change it.
+## Publish the update
+1. Review the website and CV before making them public. The exact Google Docs PDF export (cv.eleazar.v.website) includes the email address and telephone number. Only publish if those details are intended to be public. The medical translation is an illustrative AI-assisted draft for review, not client work.
+2. Extract this ZIP. In your existing GitHub Pages repository, choose Code > Add file > Upload files.
+3. Upload the extracted contents directly to the root: index.html, portrait.webp, cv.pdf, .nojekyll and README.md. Do not upload the ZIP or enclosing directory.
+4. Commit to your existing publishing branch (typically main). If your repository requires a pull request, create and merge it.
+5. Wait for the Pages deployment and verify the live site in each language. Test the CV download and the email button.
+6. If needed, check Settings > Pages; keep the same branch and /(root) settings used by the live website.
 
-## Customize before publishing
+The Google Doc itself is not publicly shared by this update. The downloaded PDF snapshot is served by GitHub. To replace the CV later, export your updated Google Doc as a PDF named cv.pdf and upload it to the same repository root.
 
-- Review the wording about your experience, services, and certificate. Add any additional credentials only once the wording and details are confirmed.
-- The supplied portrait is already included as `portrait.webp`, with its original image bytes preserved. To change it, replace that file or update the image source in `index.html`.
-- Save a **public-safe** PDF CV as `cv.pdf` beside index.html. Replace the CV placeholder paragraph with `<a href="cv.pdf" download>Download my CV (PDF)</a>`. Remove your personal address, ID numbers, private phone/email and any non-public employer/client details before publishing.
-- Replace the example portfolio cards with your actual YouTube video links and sample work. For translation, use only work you own or are allowed to publish. Never include patient information or medical-call recordings.
-- Add public professional contact details you want recruiters to use. Do not include private credentials or passwords.
-- Edit the colors in the frosted-glass visual system near the end of the CSS (in `index.html`) if you want a different look.
-
-## Publish to GitHub Pages (after reviewing the site)
-
-1. Sign in to GitHub and make a new **public** repository named `YOUR-USERNAME.github.io`, replacing YOUR-USERNAME with your real GitHub username.
-2. On the repository's Code tab, choose Add file → Upload files. Upload the contents of the extracted folder directly into the repository root (not the ZIP or enclosing folder). Commit the files to the `main` branch.
-3. Go to Settings → Pages. Select **Deploy from a branch**, choose `main` and `/(root)`, and save.
-4. Once GitHub finishes deploying, use the URL shown in the Pages settings to verify your site on a computer and phone. Update the same files and commit to refresh it.
-
-GitHub Pages can host a personal, non-transactional résumé/portfolio from a public repository at no hosting charge; a custom domain is optional and costs extra through a domain registrar. Public repositories and published sites are visible to everyone, including their commit history. Review all content **before** uploading.
-
-Official setup guide: https://docs.github.com/en/pages/quickstart
-
-## Files
-
-- `portrait.webp` — original supplied portrait.
-- `index.html` — your portfolio and all of its styling in one file.
-- `README.md` — these preview, editing and publishing steps.
-- `.nojekyll` — tells GitHub Pages to serve the static files as-is.
+The site language changes all website copy and labels; the source/target translation demonstration remains in English and Spanish and the CV stays in English. No external translation API or paid software is required.
